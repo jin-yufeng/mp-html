@@ -171,7 +171,12 @@ export default {
   },
   mounted () {
     this.$nextTick(() => {
+      // #ifdef MP-TOUTIAO
+      for (this.root = this.$scope.selectOwnerComponent().$vm; this.root.$options.name !== 'mp-html'; this.root = this.root.$scope.selectOwnerComponent().$vm);
+      // #endif
+      // #ifndef MP-TOUTIAO
       for (this.root = this.$parent; this.root.$options.name !== 'mp-html'; this.root = this.root.$parent);
+      // #endif
     })
     // #ifdef H5 || APP-PLUS
     if (this.opts[0]) {
