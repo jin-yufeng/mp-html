@@ -1,7 +1,22 @@
 # 📖 更新日志 :id=changelog
 
+## v2.5.3
+发布时间：*2026-12-12*  
+主要更新：
+1. `F` 修复了 `uni-app` 包 `vue3` 内容缩短时可能报错的问题 [#690](https://github.com/jin-yufeng/mp-html/pull/690) [#699](https://github.com/jin-yufeng/mp-html/issues/699) [#706](https://github.com/jin-yufeng/mp-html/issues/706) by [@kiloc](https://github.com/kiloc)
+2. `F` 修复了原生包跨行列表格单元格内布局可能不正确的问题 [#692](https://github.com/jin-yufeng/mp-html/issues/692) [#701](https://github.com/jin-yufeng/mp-html/pull/701) by [@workstonedai-collab](https://github.com/workstonedai-collab)
+3. `F` 修复了支付宝小程序原生包构建报错的问题 [详细](https://github.com/jin-yufeng/mp-html/issues/681)
+4. `F` 修复了使用 `&#xxx;` 的实体且大于 `65535` 时字符不显示的问题 [详细](https://github.com/jin-yufeng/mp-html/pull/702) by [@workstonedai-collab](https://github.com/workstonedai-collab)
+5. `F` 修复了微信小程序原生包 `skyline` 模式下错误换行的问题 [详细](https://github.com/jin-yufeng/mp-html/pull/705) by [@devoink](https://github.com/devoink)
+6. `F` 修复了 `uni-app` 包字节小程序点击无效果的问题
+7. `F` 修复了 [card](advanced/plugin#card) 插件可能不显示的问题
+8. `F` 修复了 [editable](advanced/plugin#editable) 插件跨行列表格结束编辑后显示不正常的问题 [详细](https://github.com/jin-yufeng/mp-html/issues/694)
+9. `F` 修复了 [editable](advanced/plugin#editable) 插件多次撤销后重做可能无法恢复的问题 [详细](https://github.com/jin-yufeng/mp-html/pull/703) by [@workstonedai-collab](https://github.com/workstonedai-collab)
+10. `F` 回滚 [markdown](advanced/plugin#markdown) 插件中 `marked.js`，修复 `uni-app` 的 `app` 端报错的问题 [详细](https://github.com/jin-yufeng/mp-html/issues/700)
+
 ## v2.5.2
-发布时间：*2025-12-14*
+发布时间：*2025-12-14*  
+主要更新：
 1. `A` 增加了音视频暂停 [pause](basic/event#pause) 和视频全屏 [fullscreenchange](basic/event#fullscreenchange) 事件 [#495](https://github.com/jin-yufeng/mp-html/issues/495) [#595](https://github.com/jin-yufeng/mp-html/issues/595)
 2. `U` 优化了 [流式输出](overview/feature#stream) 效果，通过差量更新解决闪烁问题 [详细](https://github.com/jin-yufeng/mp-html/issues/657) 
 3. `U` [latex](advanced/plugin#latex) 插件更新字体文件 [详细](https://github.com/jin-yufeng/mp-html/pull/647) by [@JiuyeXD](https://github.com/JiuyeXD) 

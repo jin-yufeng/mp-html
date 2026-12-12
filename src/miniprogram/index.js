@@ -1,5 +1,5 @@
 /*!
- * mp-html v2.5.2
+ * mp-html v2.5.3
  * https://github.com/jin-yufeng/mp-html
  *
  * Released under the MIT license
