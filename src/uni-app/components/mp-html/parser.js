@@ -130,7 +130,7 @@ function decodeEntity (str, amp) {
     if (j === -1) break
     if (str[i + 1] === '#') {
       // &#123; 形式的实体
-      code = parseInt((str[i + 2] === 'x' ? '0' : '') + str.substring(i + 2, j))
+      code = parseInt((str[i + 2] === 'x' || str[i + 2] === 'X' ? '0' : '') + str.substring(i + 2, j))
       if (!isNaN(code)) {
         const value = code > 0xffff && code <= 0x10ffff
           ? String.fromCharCode(0xd800 + ((code - 0x10000) >> 10), 0xdc00 + ((code - 0x10000) & 0x3ff))

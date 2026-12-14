@@ -46,6 +46,8 @@ describe.each(parsers)('%s numeric entities', (name, file) => {
     ['last Unicode point', '&#1114111;', String.fromCodePoint(0x10ffff)],
     ['BMP Chinese', '&#20013;', '中'],
     ['BMP hex', '&#x4E2D;', '中'],
+    ['uppercase X BMP hex', '&#X4E2D;', '中'],
+    ['uppercase X hexadecimal emoji', '&#X1F600;', '😀'],
     ['plain emoji', '😀', '😀']
   ])('%s survives text parsing', (_, input, expected) => {
     expect(parse('<p>before ' + input + ' after</p>')[0].children[0].text).toBe('before ' + expected + ' after')
